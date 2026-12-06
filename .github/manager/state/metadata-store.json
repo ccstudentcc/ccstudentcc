@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T22:30:36Z",
+  "generated_at": "2026-12-06T12:42:49Z",
   "backend": "json-files-in-repo",
   "transaction_model": "atomic-file-write",
   "manifest_version": 1,
-  "write_count": 4377,
-  "last_persisted_at": "2026-12-05T22:30:36Z",
+  "write_count": 4387,
+  "last_persisted_at": "2026-12-06T12:42:49Z",
   "last_write_batch": [
     ".github/manager/state/state.json",
     ".github/manager/state/dag.json",
@@ -15,7 +15,7 @@
     ".github/manager/state/dead-letters.json"
   ],
   "consistency_status": "healthy",
-  "total_size_bytes": 69196,
+  "total_size_bytes": 69217,
   "documents": [
     {
       "name": "workflow_spec",
@@ -29,57 +29,57 @@
       "name": "runtime_state",
       "path": ".github/manager/state/state.json",
       "exists": true,
-      "size_bytes": 55428,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "6c6541ced51556af1a85dae7ae0601c00b7999615e9ec8db8a1be985299df70a"
+      "size_bytes": 55442,
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "7c154dc85978445bec949f3c5a2118da7e75fd7bc56158d908c4a8d96d9fb1ab"
     },
     {
       "name": "dag_snapshot",
       "path": ".github/manager/state/dag.json",
       "exists": true,
       "size_bytes": 774,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "2d56fff69da5c04b66534ff3ca6120e16366babe992dec2e8469bfb08acc1c9c"
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "128780ec985592c7091c5008ee1702a0627635aa448791fd11cad2812e8758bf"
     },
     {
       "name": "scheduler_snapshot",
       "path": ".github/manager/state/scheduler.json",
       "exists": true,
       "size_bytes": 377,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "2fa3a228738ea0f2af51e42430d670d7c218657a7677eaace8247ca7feac460f"
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "184d8a518ca4c5380113f1c847a8a161307a4f94ce36b27e0740ebad4f944192"
     },
     {
       "name": "queue_snapshot",
       "path": ".github/manager/state/queue.json",
       "exists": true,
       "size_bytes": 1531,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "5c72e6b40de8d8e620305934f05b35411ff27b51981c37dea3449443b735551f"
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "05acca787606333604caad70b92e6efdf00a6a57138b53e3673d0736d150329a"
     },
     {
       "name": "event_log",
       "path": ".github/manager/state/event-log.json",
       "exists": true,
-      "size_bytes": 2335,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "2b3282f49a9b46711ed6e29279ccf0af88435437b49c8aadd10446594862bca5"
+      "size_bytes": 2342,
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "e1172245359f87fd0340bed321d4a01bc00de421ecad3e28cfa72d9ef7534c77"
     },
     {
       "name": "dead_letters",
       "path": ".github/manager/state/dead-letters.json",
       "exists": true,
       "size_bytes": 650,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "6ed3aebb63d6572bf24d9b44d437e4628c682966d739e30c7b9eab23bcf3d50d"
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "e51c7bb8837a153426900d019c1d91b2d1bf078c3149b1348b09369bf2a42624"
     },
     {
       "name": "metadata_manifest",
       "path": ".github/manager/state/metadata-store.json",
       "exists": true,
       "size_bytes": 2848,
-      "updated_at": "2026-12-05T22:30:36Z",
-      "checksum": "73ed1cb7a2a87d31dd4343a546c473105b0e8084bea412546ed273ddd037dc50"
+      "updated_at": "2026-12-06T12:42:49Z",
+      "checksum": "22fd970ff218f43ec6202dd05a6898962b726194bd9b5b53a7ed6e219661d8f4"
     }
   ],
   "missing_documents": []
